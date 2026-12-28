@@ -10,7 +10,7 @@
 
 <p align="center">
   A browser-native desktop with a real window manager, a layered web kernel, deep personalization,
-  built-in applications, and cloud services — working together as one coherent OS.
+  built-in applications, and cloud services working together as one coherent OS.
 </p>
 
 <p align="center">
