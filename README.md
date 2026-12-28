@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/icons/helix.svg" width="88" alt="HelixOS logo" />
+  <img src="helix.svg" width="88" alt="HelixOS logo" />
 </p>
 
 <h1 align="center">HelixOS</h1>
